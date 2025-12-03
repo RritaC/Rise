@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+@theme {
+  --color-cream: #F5F1EB;
+  --color-beige: #E8E3D8;
+  --color-sage: #9CAF88;
+  --color-olive: #7A8471;
+  --color-taupe: #B8A99A;
+  --color-camel: #C9A96B;
+  --color-stone: #D4C5B9;
+  --color-navy: #2C3E50;
+  --color-burgundy: #722F37;
+
+  --font-family-display: 'Playfair Display', serif;
+  --font-family-body: 'Montserrat', sans-serif;
+}
+
+/* Light theme (default) */
+:root,
+[data-theme="light"] {
+  --bg-primary: #F5F1EB;
+  --bg-secondary: rgba(255, 255, 255, 0.6);
+  --bg-tertiary: rgba(255, 255, 255, 0.9);
+  --text-primary: #3A3A3A;
+  --text-secondary: #B8A99A;
+  --text-accent: #2C3E50;
+  --border-color: rgba(212, 197, 185, 0.3);
+  --border-hover: rgba(114, 47, 55, 0.5);
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --bg-primary: #1E293B;
+  --bg-secondary: rgba(30, 41, 59, 0.8);
+  --bg-tertiary: rgba(51, 65, 85, 0.9);
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-accent: #FFFFFF;
+  --border-color: rgba(148, 163, 184, 0.2);
+  --border-hover: rgba(226, 232, 240, 0.4);
+  --color-navy: #E2E8F0;
+  --color-burgundy: #E8D5B7;
+  --color-taupe: #CBD5E1;
+}
+
+body {
+  font-family: var(--font-family-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
